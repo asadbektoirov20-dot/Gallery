@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    display: flex;
+    background: lightcoral;
+}
+section{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    background: lightcoral;
+}
+h2{
+    justify-items: center;
+    align-items: center;
+    font-size: 25px;
+    text-align: center;
+    position: relative;
+    top: 17px;
+}
+.fsh{
+    justify-items: center;
+    align-items: center;
+    font-size: 15px;
+    text-align: center;
+    position: relative;
+    top: 27px;
+}
+main{
+padding: 70px 30px;
+    width: 100%;
+    height: 110vh;
+    display: flex;
+    justify-content: space-evenly;    
+    flex-wrap: wrap;
+    gap: 60px;
+}
+.card{
+    width: 600px;
+    height: 250px;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+   display: flex;
+ transition: 1s ease;
+    border-radius: 15px 15px;
+}
+.card1, .card2{
+    border: 10px solid grey;
+    height: 250px;
+}
+.card1{
+    background: url('1.png');
+    background-position: center;
+    background-size: cover;
+    text-decoration: none;
+    
+   
+}
+.card2{
+    background: url('2.png');
+    background-position: center;
+    background-size: cover;
+}
+.card3{
+    background: url('3.png');
+    background-position: center;
+    background-size: cover;
+    border: 10px solid grey;
+}
+.card4{
+    background: url('4.png');
+    background-position: center;
+    background-size: cover;
+    border: 10px solid grey;
+}
+.card .pg {
+    opacity: 0;
+    transition: 0.4s ease;
+    font-size: 22px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    text-align-last: center;
+    justify-content: center;
+}
+
+.card:hover .pg {
+    opacity: 1;
+    color: white;
+    
+}
+.card:hover{
+   background: #8CDF7C; 
+    border: 10px solid khaki;
+}
